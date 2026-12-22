@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="StudentBudgetManagement/StudentBudgetManagement.vcxproj" Id="c293982d-4264-4a53-9098-16a8c9b2086b">
+    <Platform Solution="Debug|x64" Project="Win32" />
+  </Project>
+</Solution>
