@@ -2,24 +2,24 @@ INCLUDE Irvine32.inc
 
 .data
 	; 5 usernames
-	username1 BYTE "admin1", 0
-	username2 BYTE "admin2", 0
-	username3 BYTE "admin3", 0
-	username4 BYTE "admin4", 0
-	username5 BYTE "admin5", 0
+	username1 BYTE "usman", 0
+	username2 BYTE "ali", 0
+	username3 BYTE "babar", 0
+	username4 BYTE "hiba", 0
+	username5 BYTE "pakeeza", 0
 
 	; passwords of 5 username
-	password1 BYTE "pass1", 0
-	password2 BYTE "pass2", 0
-	password3 BYTE "pass3", 0
-	password4 BYTE "pass4", 0
-	password5 BYTE "pass5", 0
+	password1 BYTE "140", 0
+	password2 BYTE "090", 0
+	password3 BYTE "133", 0
+	password4 BYTE "254", 0
+	password5 BYTE "148", 0
 
-	; enter credentials msg
+	; Prompts
 	usernamePrompt BYTE "Enter username: ", 0
 	passwordPrompt BYTE "Enter password: ", 0
 
-	; variables to take credentials from input 
+	; Inputs 
 	enteredUsername BYTE 30 DUP(0)
 	enteredPassword BYTE 30 DUP(0)
 
@@ -33,6 +33,8 @@ INCLUDE Irvine32.inc
 
 	; to store correct corresponding password in this to match later 
 	correctPassword DWORD ?
+	passwordAttempts DWORD 0
+	usernameAttempts DWORD 0
 
 .code
 
@@ -40,6 +42,7 @@ PUBLIC Login
 
 Login PROC
 
+ReadUsername:
 	; read Username from user
 	mov edx, OFFSET usernamePrompt  ; mov asking message to edx
 	call WriteString  ; Write to string
@@ -73,6 +76,13 @@ Login PROC
 	call WriteString  ; Write that message to console
 	call Crlf ; mov cursor to next line
 
+	inc usernameAttempts
+	cmp usernameAttempts, 3
+	jge UsernameFailed
+
+	jmp ReadUsername
+
+UsernameFailed:
 	mov eax, 0
 	ret
 
@@ -102,6 +112,7 @@ UsernameFound: ; it displays success msg only
 	call WriteString  ; call writing string procedure 
 	call Crlf ; mov cursor to next line
 
+ReadPassword:
 	; Read Password
 	mov edx, OFFSET passwordPrompt ; ask password message
 	call WriteString ; write that message to console
@@ -119,6 +130,13 @@ UsernameFound: ; it displays success msg only
 	call WriteString ; write that string to console
 	call Crlf ; mov cursor to next line
 
+	inc passwordAttempts
+	cmp passwordAttempts, 3
+	jge PasswordFailed
+
+	jmp ReadPassword
+
+PasswordFailed:
 	mov eax, 0
 	ret
 

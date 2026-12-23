@@ -2,61 +2,126 @@ INCLUDE Irvine32.inc
 
 .data
 	filename BYTE "budget.txt", 0
-	textMsg BYTE "Student Budget Management System", 0
 	fileHandle DWORD ?
 
-.code 
-PUBLIC TestFileWrite ; make it public for other files to use
+.code
 
-TestFileWrite PROC ; make procedure
+PUBLIC SaveData
+SaveData PROC
 
-	mov edx, OFFSET filename  ; move name of file into edx
-	call CreateOutputFile ; create the file by calling the procedure onto edx
+	push ebp
+	mov ebp, esp
+	; [EBP+8] = totalBudget address
+	; [EBP+12] = totalExpenses address
+	; [EBP+16] = expenseCount address
+	; [EBP+20] = expenses array address
+	; [EBP+24] = expenseNames array adress
 
-	mov fileHandle, eax	 ; mov the handle from eax into fileHandle variable
+	; Create output file
+	mov edx, OFFSET filename
+	call CreateOutputFile
 
-	mov eax, fileHandle  ; move the file handle into eax
-	mov edx, OFFSET textMsg ; mov the address of testMsg into edx register
-	mov ecx, LENGTHOF textMsg - 1 ; minus one for null terminator
+	; Store file handle
+	mov fileHandle, eax
 
-	call WriteToFile ; call to write in file
-	mov eax, fileHandle ; move te filehandle into the eax register
-	call CloseFile ; close the file 
-	ret
+	; Write total budget
+	mov esi, [ebp+8]
+	mov edx, esi
+	mov ecx, 4
+	mov eax, fileHandle 
+	call WriteToFile
 
-TestFileWrite ENDP  ; end the procedure
+	; Write total expenses
+	mov esi, [ebp+12]
+	mov edx, esi
+	mov ecx, 4
+	mov eax, fileHandle
+	call WriteToFile
 
-PUBLIC SaveExpenses
 
-SaveExpenses PROC
+	; Write expense count
+	mov esi, [ebp+16]
+	mov edx, esi
+	mov ecx, 4
+	mov eax, fileHandle
+	call WriteToFile
+
+	; Write expenses array
+	mov esi, [ebp+20]
+	mov edx, esi
+	mov ecx, 40
+	mov eax, fileHandle
+	call WriteToFile
+
+	; Write expense names
+	mov esi, [ebp+24]
+	mov edx, esi
+	mov ecx, 320
+	mov eax, fileHandle
+	call WriteToFile
+
+	; Close the File
+	mov eax, fileHandle
+	call CloseFile
+
+	mov esp, ebp
+	pop ebp
+	ret 20
+
+SaveData ENDP
+
+PUBLIC LoadData
+LoadData PROC
 	push ebp
 	mov ebp, esp
 
-	; Create budget file
-	mov edx, OFFSET filename  ; mov offset of file name into edx
-	call CreateOutputFile	; call procedure to create file
-	mov fileHandle, eax		; mov the filehandle from eax into variable
+	; Open existing file
+	mov edx, OFFSET filename
+	call OpenInputFile
+	cmp eax, -1
+	je LoadDataFinish
 
-	; Save expense count
-	mov eax, fileHandle  ; mov the filehandle from the variable into the eax
+	; Store file Handle
+	mov fileHandle, eax
+
+	; Read total budget
 	mov edx, [ebp+8]
 	mov ecx, 4
-	call WriteToFile
+	mov eax, fileHandle
+	call ReadFromFile
 
-	; Save expense names (10 slots x 32 bytes)
-	mov eax, fileHandle  ; mov the filehandle from variable into the eax register
-	mov edx, [ebp+16] ; mov the value from the stack to edx
-	mov ecx, 320  ; give the number of characters
-	call WriteToFile
+	; Read total expenses
+	mov edx, [ebp+12]
+	mov ecx, 4
+	mov eax, fileHandle
+	call ReadFromFile
+
+	; Read expense count
+	mov edx, [ebp+16]
+	mov ecx, 4
+	mov eax, fileHandle
+	call ReadFromFile
+
+	; Read expenses array
+	mov edx, [ebp+20]
+	mov ecx, 40
+	mov eax, fileHandle
+	call ReadFromFile
+
+	mov edx, [ebp+24]
+	mov ecx, 320
+	mov eax, fileHandle
+	call ReadFromFile
 
 	; Close File
-	mov eax, fileHandle ; mov the filehandle from variable to the eax register
-	call CloseFile  ; call the procedure to close the file
+	mov eax, fileHandle
+	call CloseFile
 
-	mov esp, ebp   ; mov ebp to esp
-	pop ebp       ; pop ebp
-	ret 12
+LoadDataFinish:
+	mov esp, ebp
+	pop ebp
+	ret 20
 
+LoadData ENDP
 
-SaveExpenses ENDP
 END

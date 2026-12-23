@@ -152,6 +152,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <MASM Include="budget.asm" />
     <MASM Include="expense.asm" />
     <MASM Include="filehandling.asm" />
     <MASM Include="login.asm" />

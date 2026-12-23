@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\filehandling.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|solutionrelative:StudentBudgetManagement\\filehandling.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\expense.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|solutionrelative:StudentBudgetManagement\\expense.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|solutionrelative:StudentBudgetManagement\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\filehandling.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|solutionrelative:StudentBudgetManagement\\filehandling.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\login.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|solutionrelative:StudentBudgetManagement\\login.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\expense.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|solutionrelative:StudentBudgetManagement\\expense.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\budget.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|solutionrelative:StudentBudgetManagement\\budget.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C293982D-4264-4A53-9098-16A8C9B2086B}|StudentBudgetManagement\\StudentBudgetManagement.vcxproj|C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\menu.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -30,11 +34,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "filehandling.asm",
+              "DocumentMoniker": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\filehandling.asm",
+              "RelativeDocumentMoniker": "StudentBudgetManagement\\filehandling.asm",
+              "ToolTip": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\filehandling.asm",
+              "RelativeToolTip": "StudentBudgetManagement\\filehandling.asm",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAH4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-22T22:45:30.263Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
@@ -44,7 +70,7 @@
               "RelativeDocumentMoniker": "StudentBudgetManagement\\main.asm",
               "ToolTip": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\main.asm",
               "RelativeToolTip": "StudentBudgetManagement\\main.asm",
-              "ViewState": "AgIAAPgAAAAAAAAAAAAAAAgBAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAHoAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-12-22T15:32:23.375Z",
               "EditorCaption": "",
@@ -52,27 +78,27 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "filehandling.asm",
-              "DocumentMoniker": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\filehandling.asm",
-              "RelativeDocumentMoniker": "StudentBudgetManagement\\filehandling.asm",
-              "ToolTip": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\filehandling.asm",
-              "RelativeToolTip": "StudentBudgetManagement\\filehandling.asm",
-              "ViewState": "AgIAACMAAAAAAAAAAAAQwDAAAAAgAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "budget.asm",
+              "DocumentMoniker": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\budget.asm",
+              "RelativeDocumentMoniker": "StudentBudgetManagement\\budget.asm",
+              "ToolTip": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\budget.asm",
+              "RelativeToolTip": "StudentBudgetManagement\\budget.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-22T17:39:50.025Z",
+              "WhenOpened": "2026-12-22T19:55:41.615Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "expense.asm",
               "DocumentMoniker": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\expense.asm",
               "RelativeDocumentMoniker": "StudentBudgetManagement\\expense.asm",
               "ToolTip": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\expense.asm",
               "RelativeToolTip": "StudentBudgetManagement\\expense.asm",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAQwEEAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAkwHoAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-12-22T15:36:51.278Z",
               "EditorCaption": "",
@@ -80,13 +106,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "login.asm",
               "DocumentMoniker": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\login.asm",
               "RelativeDocumentMoniker": "StudentBudgetManagement\\login.asm",
               "ToolTip": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\login.asm",
               "RelativeToolTip": "StudentBudgetManagement\\login.asm",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAACYAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAAJgAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-12-22T15:37:16.697Z",
               "EditorCaption": "",
@@ -94,13 +120,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "menu.asm",
               "DocumentMoniker": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\menu.asm",
               "RelativeDocumentMoniker": "StudentBudgetManagement\\menu.asm",
               "ToolTip": "C:\\Users\\Azan Ahmed\\source\\repos\\StudentBudgetManagement\\StudentBudgetManagement\\menu.asm",
               "RelativeToolTip": "StudentBudgetManagement\\menu.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-12-22T15:37:59.5Z",
               "EditorCaption": "",

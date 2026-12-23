@@ -27,6 +27,9 @@
     <MASM Include="menu.asm">
       <Filter>Source Files</Filter>
     </MASM>
+    <MASM Include="budget.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
     <MASM Include="filehandling.asm">
       <Filter>Source Files</Filter>
     </MASM>
